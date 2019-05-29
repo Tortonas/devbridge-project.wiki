@@ -1,7 +1,7 @@
 # Private online drive project
 
-The idea of the project is to create a personal online drive, which would be super easy and comfortable to use.
+### The idea of the project is to create a personal online drive, which would be super easy and comfortable to use.
 
-The main purpose of the project is to allow the user to upload and store their files on the system, to be able to view, download and delete them.
+### The main purpose of the project is to allow the user to upload and store their files on the system, to be able to view, download and delete them.
 
-The system is more focused on small firms/companies or families who want to have a private data store.
+### The system is more focused on small firms/companies or families who want to have a private data store.
