@@ -6,4 +6,4 @@
 
 ### The system is more focused on small firms/companies or families who want to have a private data storage.
 
-# [Technical features of the project](https://github.com/Tortonas/devbridge-project/wiki/Technical-features-of-the-project)
+## [Technical features of the project](https://github.com/Tortonas/devbridge-project/wiki/Technical-features-of-the-project)
