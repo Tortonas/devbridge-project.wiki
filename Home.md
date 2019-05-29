@@ -10,3 +10,4 @@
 .
 ## Links:
 * ### [Technical features of the project](https://github.com/Tortonas/devbridge-project/wiki/Technical-features-of-the-project)
+* ### [System development technologies](https://github.com/Tortonas/devbridge-project/wiki/Technical-features-of-the-project)
